@@ -56,84 +56,84 @@ The global mobile accounting and cloud HR/payroll software market is estimated a
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.
+Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP uniting double-entry accounting, mobile receipt expense capture, invoicing, attendance check-ins, and HR leave/payroll workflows in a mobile-responsive interface.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted receipt and HR document OCR archiving platform with native iOS and Android mobile scanner apps.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   100% open-source unified ERP and double-entry accounting suite shipping with an installable mobile PWA for expense claims, receipt uploads, and invoicing.
 
-- **[Firefly III (`firefly-iii/firefly-iii`) & Waterfly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III (`firefly-iii/firefly-iii`) & Waterfly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted AGPL-3.0 double-entry accounting and expense manager paired with open-source Android (`Waterfly III`) and React Native (`Abacus`) mobile apps for receipt attachments and budgets.
 
-- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first, privacy-focused open-source budgeting and expense tracking app with mobile-friendly PWA support and bank sync capabilities.
 
-- **[Aureus ERP (`aureuserp/aureuserp`)](https://github.com/aureuserp/aureuserp)** [![GitHub stars](https://img.shields.io/github/stars/aureuserp/aureuserp?style=social&color=white)](https://github.com/aureuserp/aureuserp/stargazers)  
+- **[Aureus ERP (`aureuserp/aureuserp`)](https://github.com/aureuserp/aureuserp)** [![GitHub_Stars](https://img.shields.io/github/stars/aureuserp/aureuserp?style=social&color=white)](https://github.com/aureuserp/aureuserp/stargazers)  
   Modern Laravel and FilamentPHP open-source ERP covering modular accounting, invoicing, and employee operations.
 
-- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Open-source invoicing, expense tracking, and time-billing platform paired with native open-source iOS and Android Flutter apps for mobile receipt capture and client billing.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, self-hosted PHP/Laravel online accounting and business management software with mobile-responsive invoicing, expense tracking, receipt attachments, and HR/payroll apps.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Modern open-source HR and payroll suite with an installable mobile PWA for geolocation check-ins, leave approvals, expense claims, and salary slips.
 
-- **[Crater (`crater-invoice/crater`)](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater (`crater-invoice/crater`)](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Open-source PHP/Laravel and Vue mobile-responsive invoicing and expense tracking application for freelancers and small teams with receipt uploads.
 
-- **[Dolibarr ERP/CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP/CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Open-source PHP ERP/CRM suite featuring mobile-friendly double-entry accounting, employee expense reports with receipt uploads, leave requests, and invoicing.
 
-- **[ezBookkeeping (`mayswind/ezbookkeeping`)](https://github.com/mayswind/ezbookkeeping)** [![GitHub stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
+- **[ezBookkeeping (`mayswind/ezbookkeeping`)](https://github.com/mayswind/ezbookkeeping)** [![GitHub_Stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
   Lightweight, self-hosted Go/Vue accounting and expense app featuring a mobile-first UI, receipt OCR attachment, multi-currency rates, and MCP AI integration.
 
-- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing, invoicing, and payment platform designed for automated recurring revenue and financial ledger integration.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Mobile-responsive employee time tracking, billable hours, and expense exports into accounting systems.
 
-- **[Frappe Books (`frappe/books`)](https://github.com/frappe/books)** [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers)  
+- **[Frappe Books (`frappe/books`)](https://github.com/frappe/books)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers)  
   Free, local-first double-entry accounting software built by Frappe for streamlined small-business bookkeeping, invoicing, and expense reporting.
 
-- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Self-hosted open-source double-entry financial accounting and inventory platform offering headless APIs, expense tracking, and mobile-friendly financial reporting.
 
-- **[BeeCount (`TNT-Likely/BeeCount`)](https://github.com/TNT-Likely/BeeCount)** [![GitHub stars](https://img.shields.io/github/stars/TNT-Likely/BeeCount?style=social&color=white)](https://github.com/TNT-Likely/BeeCount/stargazers)  
+- **[BeeCount (`TNT-Likely/BeeCount`)](https://github.com/TNT-Likely/BeeCount)** [![GitHub_Stars](https://img.shields.io/github/stars/TNT-Likely/BeeCount?style=social&color=white)](https://github.com/TNT-Likely/BeeCount/stargazers)  
   Local-first open-source Flutter bookkeeping app for iOS and Android featuring AI receipt OCR scanning, WebDAV/S3 sync, and MCP server tools.
 
-- **[OpenScan (`Ethereal-Developers-Inc/OpenScan`)](https://github.com/Ethereal-Developers-Inc/OpenScan)** [![GitHub stars](https://img.shields.io/github/stars/Ethereal-Developers-Inc/OpenScan?style=social&color=white)](https://github.com/Ethereal-Developers-Inc/OpenScan/stargazers)  
+- **[OpenScan (`Ethereal-Developers-Inc/OpenScan`)](https://github.com/Ethereal-Developers-Inc/OpenScan)** [![GitHub_Stars](https://img.shields.io/github/stars/Ethereal-Developers-Inc/OpenScan?style=social&color=white)](https://github.com/Ethereal-Developers-Inc/OpenScan/stargazers)  
   Privacy-first open-source Flutter mobile scanning of expense receipts and HR documents into PDFs.
 
-- **[Horilla HR & Horilla Mobile (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR & Horilla Mobile (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   LGPL-2.1 open-source Django HRMS paired with a native Flutter mobile client supporting attendance punches, face detection, leave approvals, reimbursements, and payroll slips.
 
-- **[OrangeHRM Open Source & Mobile (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM Open Source & Mobile (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Established open-source HR management platform paired with a React Native mobile client for attendance punch-in/out, leave workflows, and employee records.
 
-- **[iDempiere (`idempiere/idempiere`)](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+- **[iDempiere (`idempiere/idempiere`)](https://github.com/idempiere/idempiere)** [![GitHub_Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
   Enterprise Java open-source ERP, accounting, and HR suite featuring multi-currency general ledgers, mobile-friendly web UIs, and employee expense/timesheet workflows.
 
-- **[TailPOS (`bailabs/tailpos`)](https://github.com/bailabs/tailpos)** [![GitHub stars](https://img.shields.io/github/stars/bailabs/tailpos?style=social&color=white)](https://github.com/bailabs/tailpos/stargazers)  
+- **[TailPOS (`bailabs/tailpos`)](https://github.com/bailabs/tailpos)** [![GitHub_Stars](https://img.shields.io/github/stars/bailabs/tailpos?style=social&color=white)](https://github.com/bailabs/tailpos/stargazers)  
   Open-source mobile point-of-sale application syncing sales and inventory directly into ERPNext accounting ledgers.
 
-- **[POS-Awesome (`ucraft-com/POS-Awesome`)](https://github.com/ucraft-com/POS-Awesome)** [![GitHub stars](https://img.shields.io/github/stars/ucraft-com/POS-Awesome?style=social&color=white)](https://github.com/ucraft-com/POS-Awesome/stargazers)  
+- **[POS-Awesome (`ucraft-com/POS-Awesome`)](https://github.com/ucraft-com/POS-Awesome)** [![GitHub_Stars](https://img.shields.io/github/stars/ucraft-com/POS-Awesome?style=social&color=white)](https://github.com/ucraft-com/POS-Awesome/stargazers)  
   Mobile/tablet point-of-sale checkout syncing directly into ERPNext accounting and HR ledgers.
 
-- **[Tryton (`tryton/tryton`)](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+- **[Tryton (`tryton/tryton`)](https://github.com/tryton/tryton)** [![GitHub_Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
   Modular Python open-source business platform providing strict double-entry accounting, timesheets, employee expense management, and invoicing.
 
-- **[OpenHRApp (`mimnets/OpenHRApp`)](https://github.com/mimnets/OpenHRApp)** [![GitHub stars](https://img.shields.io/github/stars/mimnets/OpenHRApp?style=social&color=white)](https://github.com/mimnets/OpenHRApp/stargazers)  
+- **[OpenHRApp (`mimnets/OpenHRApp`)](https://github.com/mimnets/OpenHRApp)** [![GitHub_Stars](https://img.shields.io/github/stars/mimnets/OpenHRApp?style=social&color=white)](https://github.com/mimnets/OpenHRApp/stargazers)  
   Self-hosted React 19, TypeScript, and Supabase HRMS built as an installable PWA on iOS and Android with GPS + biometric attendance and leave management.
 
-- **[StaffDock (`mesubash/staffdock`)](https://github.com/mesubash/staffdock)** [![GitHub stars](https://img.shields.io/github/stars/mesubash/staffdock?style=social&color=white)](https://github.com/mesubash/staffdock/stargazers)  
+- **[StaffDock (`mesubash/staffdock`)](https://github.com/mesubash/staffdock)** [![GitHub_Stars](https://img.shields.io/github/stars/mesubash/staffdock?style=social&color=white)](https://github.com/mesubash/staffdock/stargazers)  
   Lightweight open-source React mobile self-service portal for ERPNext and Frappe HR covering employee expense claims, receipt uploads, attendance, and leave workflows.
 
 **Frameworks for building custom systems**: Combine **ERPNext + Frappe HR** or **Odoo Community** (for unified accounting + HR backends) with **Flutter / Expo (React Native)**, **Paperless-ngx / PaddleOCR** (for receipt OCR), and **PowerSync** (for offline mobile sync) for a complete, zero-lock-in mobile accounting and HR platform.
